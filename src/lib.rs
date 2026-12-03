@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS-prometheus-node-exporter: prometheus node exporter component model.
 //!
 //! Real implementation: exporters, events, validation, deterministic storage.
