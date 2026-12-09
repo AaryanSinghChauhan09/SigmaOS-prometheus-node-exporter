@@ -1,5 +1,9 @@
 //! prometheus-node-exporter — backend-dispatch library.
+//!
+//! Plus a metrics model: Prometheus text exposition parser (HELP/TYPE/
+//! labels/escapes/histogram grouping), collector registry, renderer.
 #![forbid(unsafe_code)]
+pub mod metrics;
 use std::ffi::OsString;
 use std::path::PathBuf;
 use std::process::{Command, ExitStatus};
