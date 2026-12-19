@@ -1,6 +1,6 @@
 ---
 name: sigmaos-prometheus-node-exporter-maintenance
-description: Maintain SigmaOS-prometheus-node-exporter (system): Prometheus Node Exporter
+description: "Maintain SigmaOS-prometheus-node-exporter (system): Prometheus Node Exporter"
 ---
 
 # SigmaOS-prometheus-node-exporter Maintenance & Parity Skill
