@@ -7,7 +7,7 @@ description = "Prometheus Node Exporter"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-prometheus-node-exporter"]
 depends_on = []
 
 [maturity]
