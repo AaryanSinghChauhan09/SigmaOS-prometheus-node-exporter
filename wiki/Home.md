@@ -1,10 +1,10 @@
 # SigmaOS-prometheus-node-exporter
 
-Prometheus Node Exporter
+Prometheus node_exporter metrics endpoint — backend-dispatch library
 
 ## Overview
 
-`SigmaOS-prometheus-node-exporter` — Prometheus Node Exporter. It follows the fleet-wide
+`SigmaOS-prometheus-node-exporter` — Prometheus node_exporter metrics endpoint — backend-dispatch library. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

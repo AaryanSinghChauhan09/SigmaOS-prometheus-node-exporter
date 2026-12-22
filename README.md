@@ -1,6 +1,6 @@
 # SigmaOS-prometheus-node-exporter
 
-- **Description:** Prometheus Node Exporter
+- **Description:** Prometheus node_exporter metrics endpoint — backend-dispatch library
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 3 source file(s), ~632 non-empty LOC
 - **Tests:** `tests/` present

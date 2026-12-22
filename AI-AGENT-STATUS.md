@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-prometheus-node-exporter
-- **Description:** Prometheus Node Exporter
+- **Description:** Prometheus node_exporter metrics endpoint — backend-dispatch library
 - **Implementation:** Rust — 4 source file(s), ~642 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 3

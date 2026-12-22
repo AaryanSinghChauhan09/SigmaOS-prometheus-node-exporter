@@ -3,7 +3,7 @@ name = "SigmaOS-prometheus-node-exporter"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Prometheus Node Exporter"
+description = "Prometheus node_exporter metrics endpoint — backend-dispatch library"
 upstream = []
 
 [contract]

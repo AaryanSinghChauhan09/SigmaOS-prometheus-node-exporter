@@ -1,6 +1,6 @@
 # SigmaOS-prometheus-node-exporter Component Wiki
 
-Prometheus Node Exporter
+Prometheus node_exporter metrics endpoint — backend-dispatch library
 
 ## Component contract
 

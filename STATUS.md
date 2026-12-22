@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Prometheus Node Exporter
+- **Description:** Prometheus node_exporter metrics endpoint — backend-dispatch library
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-prometheus-node-exporter` · Version `0.1.0` · Kind `observability` · Category `Observability`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
