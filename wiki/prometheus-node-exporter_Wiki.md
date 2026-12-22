@@ -4,7 +4,7 @@ Prometheus Node Exporter
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-prometheus-node-exporter`
 - **Maturity:** Implemented
 - **Language:** rust
 
