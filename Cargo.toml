@@ -3,7 +3,7 @@ name = "SigmaOS-prometheus-node-exporter"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "Prometheus Node Exporter"
+description = "Prometheus node_exporter metrics endpoint — backend-dispatch library"
 
 [lib]
 name = "prometheus_node_exporter"
